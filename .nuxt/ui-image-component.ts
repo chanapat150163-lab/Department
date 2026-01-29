@@ -1,1 +1,1 @@
-export { default } from "C:/Users/iHC/Desktop/work/department/db-front/node_modules/@nuxt/image/dist/runtime/components/NuxtImg.vue";
+export { default } from "C:/Users/iHC/Desktop/work/Major Work/department/node_modules/@nuxt/image/dist/runtime/components/NuxtImg.vue";

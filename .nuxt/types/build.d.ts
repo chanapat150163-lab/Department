@@ -15,7 +15,7 @@ declare module "#build/test-component-wrapper.mjs";
 declare module "#build/image-options.mjs";
 declare module "#build/color-mode-options.mjs";
 declare module "#build/devtools/settings.mjs";
-declare module "#build/runtime.vue-devtools-client.WwQOPmy_wD1jYxUzYxTiYkJ60OGGYWKyODbXwx7BIOk.js";
+declare module "#build/runtime.vue-devtools-client.3whChe6QQQhVVWp6Fzt8jIeU9e2YAWA_4jY3iaGLwdc.js";
 declare module "#build/routes.mjs";
 declare module "#build/pages.mjs";
 declare module "#build/router.options.mjs";

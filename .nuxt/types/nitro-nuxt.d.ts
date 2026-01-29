@@ -1,7 +1,7 @@
 
 /// <reference path="app.config.d.ts" />
 /// <reference path="runtime-config.d.ts" />
-/// <reference types="C:/Users/iHC/Desktop/work/department/db-front/node_modules/@nuxt/nitro-server/dist/index.mjs" />
+/// <reference types="C:/Users/iHC/Desktop/work/Major Work/department/node_modules/@nuxt/nitro-server/dist/index.mjs" />
 /// <reference path="../image/providers.d.ts" />
 /// <reference path="nitro-middleware.d.ts" />
 

@@ -1,1 +1,1 @@
-export { default } from "file:///C:/Users/iHC/Desktop/work/department/db-front/node_modules/@nuxt/vite-builder/dist/runtime/vite-node.mjs"
+export { default } from "file:///C:/Users/iHC/Desktop/work/Major%20Work/department/node_modules/@nuxt/vite-builder/dist/runtime/vite-node.mjs"

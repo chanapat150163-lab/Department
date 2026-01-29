@@ -66,4 +66,111 @@
 }
 
 
+/* ===== CARD ===== */
+.cyber-card {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto 60px;
+  padding: 40px 32px 32px;
+  background: linear-gradient(180deg, rgba(8,30,40,.95), rgba(2,6,23,.98));
+  border: 1px solid rgba(20,255,200,.4);
+  box-shadow:
+    0 0 30px rgba(20,255,200,.35),
+    inset 0 0 18px rgba(20,255,200,.15);
+}
+
+/* scanline */
+.cyber-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255,255,255,.03),
+    rgba(255,255,255,.03) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+  pointer-events: none;
+}
+
+/* ===== FORM ===== */
+.cyber-form {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.cyber-form input {
+  padding: 14px;
+  background: rgba(2,6,23,.9);
+  border: 1px solid rgba(20,255,200,.45);
+  color: #e5ffff;
+  transition: .25s;
+}
+
+.cyber-form input:focus {
+  border-color: #14f1d9;
+  box-shadow: 0 0 18px rgba(20,255,200,.8);
+  transform: scale(1.02);
+}
+
+/* ===== ADD BUTTON ===== */
+.btn-add {
+  position: absolute;
+  top: -18px;
+  right: 24px;
+  padding: 12px 22px;
+  background: linear-gradient(135deg, #00ff9c, #14f1d9);
+  color: #022;
+  font-weight: 900;
+  border: none;
+  letter-spacing: 1px;
+  box-shadow: 0 0 28px rgba(0,255,170,.9);
+  cursor: pointer;
+  transition: .25s;
+}
+
+.btn-add:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 0 48px #00ff9c;
+}
+
+/* ===== ACTION BAR ===== */
+.action-bar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+/* EDIT */
+.btn-edit {
+  padding: 12px 22px;
+  background: transparent;
+  border: 2px solid #ffb020;
+  color: #ffb020;
+  box-shadow: 0 0 22px rgba(255,176,32,.6);
+  transition: .25s;
+}
+
+.btn-edit:hover {
+  background: rgba(255,176,32,.15);
+  box-shadow: 0 0 42px #ffb020;
+}
+
+/* DELETE */
+.btn-delete {
+  padding: 12px 22px;
+  background: transparent;
+  border: 2px solid #ff355d;
+  color: #ff355d;
+  box-shadow: 0 0 22px rgba(255,53,93,.6);
+  transition: .25s;
+}
+
+.btn-delete:hover {
+  background: rgba(255,53,93,.15);
+  box-shadow: 0 0 48px #ff355d;
+}
 

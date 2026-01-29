@@ -1,15 +1,15 @@
 /// <reference types="@nuxt/eslint" />
+/// <reference types="@nuxt/telemetry" />
 /// <reference types="@nuxt/image" />
 /// <reference types="@nuxt/ui" />
 /// <reference types="@nuxt/devtools" />
-/// <reference types="@nuxt/telemetry" />
 /// <reference path="types/builder-env.d.ts" />
 /// <reference path="types/plugins.d.ts" />
 /// <reference path="types/build.d.ts" />
 /// <reference path="types/app.config.d.ts" />
 /// <reference path="types/runtime-config.d.ts" />
 /// <reference types="nuxt/app" />
-/// <reference types="C:/Users/iHC/Desktop/work/department/db-front/node_modules/@nuxt/nitro-server/dist/index.mjs" />
+/// <reference types="C:/Users/iHC/Desktop/work/Major Work/department/node_modules/@nuxt/nitro-server/dist/index.mjs" />
 /// <reference path="image/providers.d.ts" />
 /// <reference path="types/ui.d.ts" />
 /// <reference path="../node_modules/@nuxt/ui/dist/runtime/types/app.config.d.ts" />
