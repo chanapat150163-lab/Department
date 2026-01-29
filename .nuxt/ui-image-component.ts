@@ -1,0 +1,1 @@
+export { default } from "C:/Users/iHC/Desktop/work/department/db-front/node_modules/@nuxt/image/dist/runtime/components/NuxtImg.vue";
